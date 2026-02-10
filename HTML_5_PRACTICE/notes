@@ -1,0 +1,14 @@
+div , p =
+div p= desecndant 
+div > p= child combinator
+div + p= select all elements come after div elements
+div ~ u|
+first- child = 
+first-of-type
+
+
+inline 
+id 
+class
+elements
+unvirsal

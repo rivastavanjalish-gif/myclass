@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Grid Layout Page</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial;
+    background: rgb(240,240,240);
+}
+
+
+.navbar{
+    background: rgb(60,160,90);
+    color:white;
+    padding:15px;
+    text-align:center;
+    font-size:22px;
+}
+
+
+.section{
+    padding:30px;
+}
+
+/* IMAGE GRID */
+.image-grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+    background: rgb(255,255,255);
+    margin:20px;
+}
+
+.image-grid img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+
+.video-grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+    align-items:center;
+    background: rgb(220,235,245);
+    margin:20px;
+}
+
+
+.video-box{
+    grid-column: span 2;
+}
+
+.video-box video{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+/* ADDRESS SECTION */
+.address-section{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:20px;
+    background: rgb(245,230,210);
+    margin:20px;
+}
+
+
+.footer{
+    background: rgb(30,30,30);
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<div class="navbar">
+    AMAN - My Era
+</div>
+
+
+<div class="section image-grid">
+
+    <div><img src="https://static.vecteezy.com/system/resources/thumbnails/053/733/179/small/every-detail-of-a-sleek-modern-car-captured-in-close-up-photo.jpg"></div>
+    <div><img src="https://images.pexels.com/photos/30889575/pexels-photo-30889575/free-photo-of-elegant-orange-sports-car-on-scenic-road.jpeg"></div>
+    <div><img src="https://cdn.pixabay.com/photo/2024/07/13/07/40/cars-8891625_1280.jpg"></div>
+
+</div>
+
+<!-- VIDEO + PARAGRAPH -->
+<div class="section video-grid">
+
+    <div class="video-box">
+        <video controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4">
+        </video>
+    </div>
+
+    <div>
+        <p>
+            This paragraph is in the third column.  
+            The video spans across two columns just like two images combined.
+        </p>
+    </div>
+
+</div>
+
+<!-- ADDRESS + DESCRIPTION -->
+<div class="section address-section">
+
+    <div>
+        <h3>Owner Address</h3>
+        <p>
+            123 Main Street <br>
+            Delhi, India
+        </p>
+    </div>
+
+    <div>
+        <h3>Description</h3>
+        <p>
+            This section contains owner details and description.
+        </p>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 My Website
+</div>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<h1>Form Practice</h1>
+
+<form action="" method="get" oninput="result.value=Number(a.value)+ Number(b.value)">
+
+    <label for="uname">Enter username</label>
+    <input type="text" id="uname" name="username" value="Aman"><br>
+
+    <label for="pass">Enter password</label>
+    <input type="password" id="pass" name="pass" size="50" maxlength="8"><br>
+
+    <label for="emailid">Enter Email</label>
+    <input type="email" id="emailid" name="emailid" placeholder="enter Email" autofocus>
+
+
+
+    <!-- datalist tag -->
+
+
+    <input list="courses">
+    <datalist id="courses">
+        <option value="btech"></option>
+        <option value="bba"></option>
+        <option value="bca"></option>
+        
+    </datalist>
+
+    <p>
+        Addition of two number:
+
+    </p>
+    <input type="number" name="a" id="a" value="0">
+    +
+    <input type="number" name="b" id="b" value="0">
+    =
+    <output name="result" ></output>
+
+
+
+    <!-- radiooooooooo Tag -->
+
+    <p>check course</p>
+
+    <label for="btech">Btech</label>
+    <input type="radio" id="btech" name="course" value="btech"><br>
+
+    <label for="bca">BCA</label>
+    <input type="radio" id="bca" name="course" value="bca"><br>
+
+    <label for="MBa">mba</label>
+    <input type="radio" id="MBa" name="course" value="MBa"><br>
+
+    <!-- check Box tag -->
+
+    <p>choose Hobbies</p>
+
+    <label for="cooking">Cooking</label>
+    <input type="checkbox" id="cooking" name="cooking" value="cooking"><br>
+
+    <label for="reading">Reading</label>
+    <input type="checkbox" id="reading" name="reading" value="reading"><br>
+
+    <label for="GYM">GYM</label>
+    <input type="checkbox" id="GYM" name="GYM" value="GYM"><br>
+
+    <!-- Text area tag -->
+
+    <p>Write Review:</p>
+    <textarea name="review" id="review" rows="5" cols="40"></textarea><br>
+
+    <!-- option tag -->
+
+    <p>choose state:</p>
+
+    <select name="state" id="state" size="2" multiple>
+        <option value="punjab">punjab</option>
+        <option value="himmachal" selected>himmachal pradesh</option>
+        <option value="Kerala">kerala</option>
+    </select>
+
+    <p>choose fav avengers:</p>
+
+    <select name="avengers" id="avengers" size="3">
+        <option value="iron man">engr hai</option>
+        <option value="spider man">spider</option>
+        <option value="dr.strange">jadugar</option>
+    </select>
+
+    <br>
+    <!-- file tag -->
+
+    <label for="Fileshield">chhose file</label>
+    <input type="file" name="Fileshield" id="Fileshield" accept="application/pdf"><br>
+<!--  submit tag -->
+
+
+    <input type="submit" name="submitbn" id="submitbn">
+    <input type="reset" name="resetbtn" id="resetbtn">
+    
+    <input type="image" name="imagebtn" id="imagebtn" 
+    src="https://www.shutterstock.com/shutterstock/photos/332371403/display_1500/stock-vector-submit-button-332371403.jpg" 
+    width="100" height="100">
+
+    <br>
+
+    <input type="date" name="datebtn" id="datebtn">
+    <br>
+
+    <input type="time" name="timebtn" id="timebtn">
+
+    <input type="range" name="rangebtn" id="rangebtn" min="0" max="20">
+    <br>
+    <input type="color" name="colorid" id="colorid"> 
+    <br>
+    <input type="url" name="urlid" id="urlid" placeholder="enter URL"> 
+    <br>
+    <input type="tel" name="telid" id="tellid"> 
+    <br>
+    <input type="search" name="searchid" id="searchid"> 
+    <br> 
+    <input type="number" name="numberid" id="numberid">
+    <br>
+    <a href=""></a>
+
+    
+
+
+</form>
+
+</body>
+</html>
